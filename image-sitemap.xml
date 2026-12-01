@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://dndcustomdice.com/blog/led-dice-for-dnd-buying-guide</loc>
+    <image:image>
+      <image:loc>https://dndcustomdice.com/assets/blog/led-dice-for-dnd-buying-guide-hero.webp</image:loc>
+      <image:title>Glowing LED polyhedral dice in a powered tray with original fantasy miniatures</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dndcustomdice.com/assets/blog/led-dice-induction-tray-explainer.webp</image:loc>
+      <image:title>Illustration of a light-up polyhedral die inside an induction tray beside an unlit die</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://dndcustomdice.com/blog/oversized-d20-dice-game-store-buyer-guide</loc>
     <image:image>
       <image:loc>https://dndcustomdice.com/assets/blog/oversized-d20-game-store-buyer-guide-hero.webp</image:loc>
