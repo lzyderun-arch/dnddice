@@ -60,6 +60,7 @@ Core product categories:
 - Custom logo dice for RPG publishers: https://dndcustomdice.com/custom-logo-dice-for-rpg-publishers
 - Dice for subscription boxes and event gifts: https://dndcustomdice.com/dice-for-subscription-boxes-and-event-gifts
 - Blog index: https://dndcustomdice.com/blog/
+- Physical vs. digital D&D dice: practical comparison for in-person and remote play, the announced D&D Beyond mobile direction, and a game-store buyer checklist: https://dndcustomdice.com/blog/physical-vs-digital-dnd-dice-game-store-guide
 - Mystery dice packs for game stores: blind-pack RPG dice formats, customer expectations, packaging, unit economics, pilot testing, and supplier questions: https://dndcustomdice.com/blog/mystery-dice-packs-game-stores-buyer-guide
 - D20 dice roller guide for ability checks, attack rolls, modifiers, DC, AC, advantage, and disadvantage: https://dndcustomdice.com/blog/how-to-use-d20-dice-roller
 - Blog guide: https://dndcustomdice.com/blog/bulk-dnd-dice-buying-guide-for-game-stores
@@ -121,6 +122,7 @@ Core product categories:
 - How can dice brands plan private label dice packaging and SKU lines?
 - What artwork is needed for custom logo dice for RPG publishers?
 - How should subscription boxes and event teams plan themed RPG dice gifts?
+- Should game stores stock physical D&D dice as digital rollers and hybrid in-person tools become more common?
 - How should Kickstarter RPG creators choose custom dice for add-ons, stretch goals, deluxe rewards, and retail follow-up?
 - How should RPG publishers, Kickstarter creators, dice brands, and game stores choose custom d20 dice with logos, symbols, sizes, MOQ, and packaging?
 - How should buyers plan custom DND dice by material, logo or symbol face, custom dice set format, private label packaging, MOQ, sample kit, and quote checklist?
